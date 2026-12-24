@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# بعد النشر: استبدل YOUR-DOMAIN بالدومين الفعلي (مثال: username.github.io أو project.pages.dev)
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://mostafamahmoudmedia.github.io/sitemap.xml
