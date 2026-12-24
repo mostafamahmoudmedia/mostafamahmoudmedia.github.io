@@ -33,6 +33,9 @@ article ul{padding-inline-start:22px}
 .profile-photo{text-align:center;margin:0 0 26px}
 .profile-photo img{width:100%;max-width:560px;height:auto;border-radius:16px;border:2px solid var(--gold)}
 .profile-photo figcaption{color:var(--gold2);font-weight:700;margin-top:10px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:26px}
+.gallery .profile-photo{margin:0}
+.gallery .profile-photo img{max-width:100%;aspect-ratio:3/4;object-fit:cover}
 footer{border-top:1px solid var(--line);text-align:center;padding:28px 0;color:var(--muted)}
 footer .rights{color:var(--gold);font-weight:700}
 @media(max-width:600px){.hero h1{font-size:1.8rem}.hero{padding:44px 0 30px}}
